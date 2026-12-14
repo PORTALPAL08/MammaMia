@@ -73,7 +73,7 @@ async def vixsrc(streams,id,client,MFP,MFP_CREDENTIALS):
 
 async def streaming_community(streams,id,client,MFP,MFP_CREDENTIALS):
     try:
-        if "vixsrc" in SC_DOMAIN:
+        if "streaming-community.credit" in SC_DOMAIN:
             streams = await vixsrc(streams,id,client,MFP,MFP_CREDENTIALS)
         return streams
     except Exception as e:
